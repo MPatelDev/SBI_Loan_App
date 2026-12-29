@@ -12,7 +12,7 @@
     <dependency>
        <groupId>com.verizon</groupId>
        <artifactId>pwd-util</artifactId>
-       <version>2.1</version>
+       <version>1.0</version>
        <scope>runtime</scope>
     </dependency>
   </dependencies>
